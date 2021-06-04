@@ -8,7 +8,7 @@
 ### Ring-Con Driver
 Ring-Con Driver nous permettra une fois le Joy-Con assemblé au Ring-Con de simuler une manette de XBOX360.
 Au moment de cliquer sur "start" il faut que le Ring-Con soit vertical.
-Il ne faut changer aucun paramètre, il faut juste cliquer sur "start".
+Il ne faut changer aucun paramètre,![](file:///C:/Users/bendi/Pictures/ring-con%20driver.png) il faut juste cliquer sur "start".
 
 
 ### reWASD
