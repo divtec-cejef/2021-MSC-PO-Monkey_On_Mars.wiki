@@ -10,7 +10,9 @@ Ring-Con Driver nous permettra une fois le Joy-Con assemblé au Ring-Con de simu
 Au moment de cliquer sur "start" il faut que le Ring-Con soit vertical.
 Il ne faut changer aucun paramètre, il faut juste cliquer sur "start". 
 
-![](https://github.com/divtec-cejef/2021-MSC-PO-Monkey_On_Mars/blob/main/Images/ring-con_driver.png)
+![Interface application Ring-Con Driver](https://github.com/divtec-cejef/2021-MSC-PO-Monkey_On_Mars/blob/main/Images/ring-con_driver.png)
 
 ### reWASD
 reWASD nous permettra créer des macros sur l’émulation de la manette XBOX360 en touche clavier.
+
+![Interface logiciel reWASD](https://github.com/divtec-cejef/2021-MSC-PO-Monkey_On_Mars/blob/main/Images/reWASD.png)
