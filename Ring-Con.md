@@ -16,3 +16,12 @@ Il ne faut changer aucun paramètre, il faut juste cliquer sur "start".
 reWASD nous permettra créer des macros sur l’émulation de la manette XBOX360 en touche clavier.
 
 ![Interface logiciel reWASD](https://github.com/divtec-cejef/2021-MSC-PO-Monkey_On_Mars/blob/main/Images/reWASD.png)
+
+## Comment déplacer le personnages avec le Ring-Con
+Pour faire bouger le personnage à l'aide du Ring-Con c'est très facile. Il suffit simplement de configurer les touches clavier que nous avons choisi de mettre aux macros définies dans l'application reWASD.
+Nous avons choisi de mettre la touche "a" pour aller à gauche, la touche "d" pour aller à droite et la touche "space" pour sauter.
+
+Comment définir ses touches personnalisées dans l'application Unity.
+1. Se rendre dans l'onglet "edit" en haut à gauche de l'écran.
+2. Ensuite, aller dans le sous-chapitre "Project Settings...".
+3. Une fois la fenêtre "Project Settings" ouverte, sélectionner la catégorie "Input Manager".
