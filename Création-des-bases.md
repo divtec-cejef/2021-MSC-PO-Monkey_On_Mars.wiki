@@ -19,3 +19,12 @@ pour cela vous devrez créer des scripts, en faisant clique droit sur votre doss
 
 ### dans le script
 
+dans ce script, il les mouvements du joueur (gauche droite, saut, gravité) mais également permet de bloquer les saut à maximum 3 saut.
+
+![script playerMouvement partie 1](https://github.com/divtec-cejef/2021-MSC-PO-Monkey_On_Mars/blob/main/Images/script%20PlayerMouvement%201.PNG)
+![script playerMouvement partie 2](https://github.com/divtec-cejef/2021-MSC-PO-Monkey_On_Mars/blob/main/Images/script%20PlayerMouvement%202.PNG)
+
+des commentaire sont la pour explique le code, mais je vous conseil comment dis précédemment d'aller voir les tuto de TUTO UNITY FR.
+
+Ensuite, quand le script est finit, il faut le glisser en haut à gauche dans l'objet désiré (notre joueur) puis le script va s'affiche dans notre joueur (à droite).
+Finalement glisser votre Objet (le joueur) dans le script.
