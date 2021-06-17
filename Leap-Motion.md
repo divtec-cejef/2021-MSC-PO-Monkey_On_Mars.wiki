@@ -1,12 +1,15 @@
 # Leap Motion
-## Connexion du Leap Motion au PC
-1. Télécharger "Leap Motion Controller" [Leap Motion Controller](https://developer.leapmotion.com/sdk-leap-motion-controller)
-2. Brancher le Leap Motion au PC avec l'un des câbles USB fournis
-3. Décompresser le dossier téléchargé
-4. Exécuter l'application dans ce même dossier
+## Connexion du Leap Motion au PC.
+1. Télécharger "Leap Motion Controller" [Leap Motion Controller](https://developer.leapmotion.com/sdk-leap-motion-controller).
+2. Brancher le Leap Motion au PC avec l'un des câbles USB fournis.
+3. Décompresser le dossier téléchargé.
+4. Exécuter l'application dans ce même dossier.
 
 **Le Leap Motion est maintenant connecté et détectable depuis Unity**
 
-## Ajouter le Leap Motion dans un projet Unity
-1. Télécharger les assets Unity pour le Leap Motion [Leap Motion Assets Unity](https://developer.leapmotion.com/unity)
-2. 
+## Ajouter le Leap Motion dans un projet Unity.
+1. Télécharger les assets Unity pour le Leap Motion [Leap Motion Assets Unity](https://developer.leapmotion.com/unity).
+2. Décompresser le dossier téléchargé.
+3. Importer les assets sur Unity.
+4. Placer la scène du Leap Motion dans la hiérarchie du projet.
+5. 
