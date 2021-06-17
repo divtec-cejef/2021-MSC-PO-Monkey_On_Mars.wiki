@@ -13,4 +13,5 @@
 3. Importer les assets sur Unity.
 4. Placer la scène du Leap Motion dans la hiérarchie du projet.
 5. Ajout du code pour le déplacement d'une plateforme à l'aide de la position de la main.
+> fgfgfxgx
 ![Code MovePlateforme](https://github.com/divtec-cejef/2021-MSC-PO-Monkey_On_Mars/blob/main/Images/code-movePlateforme.png)
