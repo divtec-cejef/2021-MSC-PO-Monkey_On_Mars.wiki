@@ -7,4 +7,6 @@
 
 **Le Leap Motion est maintenant connecté et détectable depuis Unity**
 
-## 
+## Ajouter le Leap Motion dans un projet Unity
+1. Télécharger les assets Unity pour le Leap Motion [Leap Motion Assets Unity](https://developer.leapmotion.com/unity)
+2. 
