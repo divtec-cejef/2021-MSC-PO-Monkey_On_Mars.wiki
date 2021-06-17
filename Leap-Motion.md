@@ -15,5 +15,6 @@
 5. Ajout du code pour le déplacement d'une plateforme à l'aide de la position de la main.
 Nous avons réalisé le code suivant:
 ![Code MovePlateforme](https://github.com/divtec-cejef/2021-MSC-PO-Monkey_On_Mars/blob/main/Images/code-movePlateforme.png)
+
 Ce code récupère les valeurs "X" de la position de la main détectée par le Leap Motion.
 Le script est ajouté à l'objet "plateforme" et l'on passe en paramètre la position de la main et la position de plateforme.
