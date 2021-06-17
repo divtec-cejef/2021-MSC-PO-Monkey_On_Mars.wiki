@@ -5,6 +5,6 @@
 3. Décompresser le dossier téléchargé
 4. Exécuter l'application dans ce même dossier
 
-Le Leap Motion est maintenant connecté et detectable depuis Unity
+**Le Leap Motion est maintenant connecté et detectable depuis Unity**
 
 ## 
