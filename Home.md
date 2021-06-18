@@ -4,7 +4,7 @@
 * [Description](https://github.com/divtec-cejef/2021-MSC-PO-Monkey_On_Mars/wiki#description)
 * [Pré-requis](https://github.com/divtec-cejef/2021-MSC-PO-Monkey_On_Mars/wiki#pr%C3%A9-requis)
 ## Introduction
-Monkey On Mars est un jeu dans lequel un joueur devra créer un parcours (style doodle jump) et un autre joueur devra finir le parcours le plus vite possible.
+Monkey On Mars est un jeu dans lequel un joueur devra créer un parcours (style doodle jump) à l'aide du Leap Motion et un autre joueur devra finir le parcours le plus vite possible à l'aide du Ring-Con.
 ## Description
 Notre objectif est de faire un jeu de plateforme dans lequel un joueur doit créer le parcours avec ses mains en utilisant le leap motion et le deuxième joueur lui doit faire le parcours que le premier a réalisé en se déplaçant avec le ring-con. Pendant le parcours il y aura quelques malus qui apparaitront (monstre, trou noir, freeze, etc…).
 ## Pré-requis
