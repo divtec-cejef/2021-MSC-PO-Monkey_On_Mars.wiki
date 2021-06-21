@@ -2,6 +2,6 @@ Différents scripts vont être ajouté au fil du temps, je vais vous expliquer e
 
 ## CameraFollow
 
-Permet
+Permet d'avoir la camera qui suit le joueur sur l'axe Y
 
 
