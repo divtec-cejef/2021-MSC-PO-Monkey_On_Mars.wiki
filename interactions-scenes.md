@@ -1,5 +1,5 @@
 ### Création scènes
 
-Il faudra commencé par créer un dossier "scene" et vous aller mettre toute vos scène là dedans.
+Il faudra commencer par créer un dossier "scene" et vous allez mettre toutes vos scènes là dedans.
 
-Faite clique droit sur le dossier, create, scene.
+Faites clique droit sur le dossier, create, scene.
