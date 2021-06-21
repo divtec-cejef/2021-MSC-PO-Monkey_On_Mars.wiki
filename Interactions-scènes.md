@@ -1,41 +1,41 @@
 # Création de scènes
 
-Il faudra commencer par créer un dossier "scene" et vous allez mettre toutes vos scènes là dedans.
+Il faudra commencer par créer un dossier "scene" et vous mettre toutes vos scènes là dedans.
 
-Faites clique droit sur le dossier, create, scene.
+Faire clique droit sur le dossier, create, scene.
 
 Ensuite nous allons créer les boutons, libellés et texte view.
 Pour ce fait, il faut faire clique droit, UI, button, qui va créer le bouton et également un canvas.
 Un canvas est l'ensemble des boutons, libelles,... qu'il y a dans la scène et comment ils seront affichés.
 
 # Création scripts
-Les scripts seront surement modifiés par la suite car je n'ai pas encore introduit la base de données.
+Les scripts seront surement modifiés par la suite car on n'a pas encore introduit la base de données.
 
-## script SwitchToGameScene
+## Script SwitchToGameScene
 
 Ce script sert à changer de scène pour aller sur la scène de jeu.
 
-![script SwitchToGameScene](https://github.com/divtec-cejef/2021-MSC-PO-Monkey_On_Mars/blob/main/Images/script%20SwitchToGameScene.PNG)
+![Script SwitchToGameScene](https://github.com/divtec-cejef/2021-MSC-PO-Monkey_On_Mars/blob/main/Images/script%20SwitchToGameScene.PNG)
 
 Ensuite le script fini, mettre le script dans Canvas puis Canvas dans le bouton (à droite dans l'onglet button, on click) puis sélectionner SwitchToMainMenu, playGame(). Et faire de même pour les autres scripts si besoin.
 
 https://github.com/divtec-cejef/2021-MSC-PO-Monkey_On_Mars/blob/main/Images/param%20on%20click.png
 
-## script StartEndMenu
+## Script StartEndMenu
 
 Lancer le menu de fin quand le joueur arrive sur la plateforme.
 
-![script StartEndMenu](https://github.com/divtec-cejef/2021-MSC-PO-Monkey_On_Mars/blob/main/Images/script%20StartEndMenu.PNG)
+![Script StartEndMenu](https://github.com/divtec-cejef/2021-MSC-PO-Monkey_On_Mars/blob/main/Images/script%20StartEndMenu.PNG)
 
-## script Timer
+## Script Timer
 
 Il faudra d'abord placer un champ texte, puis on pourra le modifié ensuite suite grâce à ce script.
 Chaque seconde il décrémente le timer de 1 puis lancer le menu de fin si le compteur arrive à 0.
 
-![script Timer](https://github.com/divtec-cejef/2021-MSC-PO-Monkey_On_Mars/blob/main/Images/script%20Timer.PNG)
+![Script Timer](https://github.com/divtec-cejef/2021-MSC-PO-Monkey_On_Mars/blob/main/Images/script%20Timer.PNG)
 
-## script SwitchToMainMenu
+## Script SwitchToMainMenu
 
 Quand on clique sur le bouton restart, le menu du début se lance.
 
-![script SwitchToMainMenu](https://github.com/divtec-cejef/2021-MSC-PO-Monkey_On_Mars/blob/main/Images/script%20SwitchToMainMenu.PNG)
+![Script SwitchToMainMenu](https://github.com/divtec-cejef/2021-MSC-PO-Monkey_On_Mars/blob/main/Images/script%20SwitchToMainMenu.PNG)
