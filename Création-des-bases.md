@@ -1,5 +1,5 @@
 ## Entrée dans la scène principale
-Le jeu sera fait grâce à Unity 2D, je vous conseille de regarder les tutos de cette personne, c'est ma principale source et c'est très bien expliqué, il vous montrera les bases et comment faire un jeu de plateforme de A à Z : [TUTO Unity FR](https://www.youtube.com/watch?v=Y3-iYIs16TI&t=11s)
+Le jeu sera fait grâce à Unity 2D, je vous conseille de regarder les tutos de cette personne, c'est ma principale source et c'est très bien expliqué, il vous montrera les bases et comment faire un jeu de plateforme de A à Z : [TUTO Unity 2D](https://www.youtube.com/watch?v=Y3-iYIs16TI&t=11s)
 
 Avant de commencer, il vaut mieux avoir ces dossiers triés, donc créer un dossier import, scène, script, ou autre en cas de besoin.
 
@@ -25,7 +25,7 @@ dans ce script, il les mouvements du joueur (gauche droite, saut, gravité) mais
 ![script playerMouvement partie 1](https://github.com/divtec-cejef/2021-MSC-PO-Monkey_On_Mars/blob/main/Images/script%20PlayerMouvement%201.PNG)
 ![script playerMouvement partie 2](https://github.com/divtec-cejef/2021-MSC-PO-Monkey_On_Mars/blob/main/Images/script%20PlayerMouvement%202.PNG)
 
-Des commentaires sont là pour expliquer le code, mais je vous conseille comme dit précédemment d'aller voir les tutos de [TUTO Unity FR](https://www.youtube.com/watch?v=Y3-iYIs16TI&t=11s).
+Des commentaires sont là pour expliquer le code, mais je vous conseille comme dit précédemment d'aller voir les tutos de [TUTO Unity FR](https://www.youtube.com/channel/UCJRwb5W4ZzG43J5_dViL6Fw).
 
 Ensuite, quand le script est fini, il faut le glisser en haut à gauche dans l'objet désiré (notre joueur) puis le script va s'afficher dans notre joueur (à droite).
 Finalement glissez votre Objet (le joueur) dans le script.
