@@ -10,3 +10,10 @@ un canvas est l'ensemble des boutons, libelles,... qu'il y a dans la scène et c
 
 # Création scripts
 
+## script SwitchToGameScene
+
+ce script sert à changer de scène pour aller sur la scène de jeu
+
+![script SwitchToGameScene](https://github.com/divtec-cejef/2021-MSC-PO-Monkey_On_Mars/blob/main/Images/script%20SwitchToGameScene.PNG)
+
+ensuite le script finit, mettez le script dans Canvas puis Canvas dans le boutton (à droite dans l'onglet button, on click) puis séléctionné
