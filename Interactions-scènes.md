@@ -17,7 +17,7 @@ Ce script sert à changer de scène pour aller sur la scène de jeu.
 
 ![Script SwitchToGameScene](https://github.com/divtec-cejef/2021-MSC-PO-Monkey_On_Mars/blob/main/Images/script%20SwitchToGameScene.PNG)
 
-Ensuite le script fini, mettre le script dans Canvas puis Canvas dans le bouton (à droite dans l'onglet button, on click) puis sélectionner SwitchToMainMenu, playGame(). Et faire de même pour les autres scripts si besoin.
+Ensuite le script fini, mettre le script dans Canvas puis Canvas dans le bouton (à droite dans l'onglet button, on clic) puis sélectionner SwitchToMainMenu, playGame(). Et faire de même pour les autres scripts si besoin.
 
 ![Params](https://github.com/divtec-cejef/2021-MSC-PO-Monkey_On_Mars/blob/main/Images/param%20on%20click.png)
 
