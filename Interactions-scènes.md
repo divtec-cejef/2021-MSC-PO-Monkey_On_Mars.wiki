@@ -1,10 +1,10 @@
 # Création de scènes
 
-Il faudra commencer par créer un dossier "scene" et vous mettre toutes vos scènes là dedans.
+Il faudra commencer par créer un dossier "scene" et mettre toutes vos scènes là dedans.
 
 Faire clique droit sur le dossier, create, scene.
 
-Ensuite nous allons créer les boutons, libellés et texte view.
+Ensuite il faudra créer les boutons, libellés et texte view.
 Pour ce fait, il faut faire clique droit, UI, button, qui va créer le bouton et également un canvas.
 Un canvas est l'ensemble des boutons, libelles,... qu'il y a dans la scène et comment ils seront affichés.
 
