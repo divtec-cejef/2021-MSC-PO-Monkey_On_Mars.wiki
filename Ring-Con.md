@@ -16,7 +16,7 @@ Il ne faut changer aucun paramètre, il faut juste cliquer sur "start".
 
 
 ### reWASD
-reWASD nous permettra créer des macros sur l’émulation de la manette XBOX360 en touche clavier.
+reWASD nous permettra de créer des macros sur l’émulation de la manette XBOX360 en touche clavier.
 
 ![Interface logiciel reWASD](https://github.com/divtec-cejef/2021-MSC-PO-Monkey_On_Mars/blob/main/Images/reWASD.png)
 
@@ -26,12 +26,12 @@ Nous avons choisi de mettre la touche "a" pour aller à gauche, la touche "d" po
 
 Comment définir ses touches personnalisées dans l'application Unity.
 1. Se rendre dans l'onglet "edit" en haut à gauche de l'écran.
-2. Ensuite, allez dans le sous-chapitre "Project Settings...".
+2. Ensuite, aller dans le sous-chapitre "Project Settings...".
 3. Une fois la fenêtre "Project Settings" ouverte, sélectionner la catégorie "Input Manager".
-4. Choisissez la sous-catégorie "Horizontal" et nous avons défini les valeurs suivantes pour les mouvements horizontaux:
+4. Choisir la sous-catégorie "Horizontal" et nous avons défini les valeurs suivantes pour les mouvements horizontaux:
 (Nous avons changé uniquement les valeurs "Negative, Postive, alt Negative, alt Positive Button")
 ![Paramètres mouvements horizontaux](https://github.com/divtec-cejef/2021-MSC-PO-Monkey_On_Mars/blob/main/Images/FEN_Project-Settings-hor.png)
 
-5. Puis ouvrez l'autre sous-catégorie "Jump". Pour le jump, nous avons défini seulement une valeur:
+5. Puis ouvrir l'autre sous-catégorie "Jump". Pour le jump, nous avons défini seulement une valeur:
 (Nous avons changé uniquement les valeurs "Postive Button")
 ![Paramètres pour le saut](https://github.com/divtec-cejef/2021-MSC-PO-Monkey_On_Mars/blob/main/Images/FEN_Project-Settings-jump.png) 
