@@ -11,6 +11,6 @@ Notre objectif est de faire un jeu de plateforme dans lequel un joueur doit cré
 * [Leap Motion](https://github.com/divtec-cejef/2021-MSC-PO-Monkey_On_Mars/wiki/Leap-Motion)
 * [Ring Con](https://github.com/divtec-cejef/2021-MSC-PO-Monkey_On_Mars/wiki/Ring-Con)
 * [Création des bases](https://github.com/divtec-cejef/2021-MSC-PO-Monkey_On_Mars/wiki/Cr%C3%A9ation-des-bases)
-* [Scripts MonkeyTeleportSide et CameraFollow](https://github.com/divtec-cejef/2021-MSC-PO-Monkey_On_Mars/wiki/Scripts-MonkeyTeleportSide-et-CameraFollow)
+* [Scripts CameraFollow et MonkeyTeleportSide](https://github.com/divtec-cejef/2021-MSC-PO-Monkey_On_Mars/wiki/Scripts-MonkeyTeleportSide-et-CameraFollow)
 * [Interactions scènes](https://github.com/divtec-cejef/2021-MSC-PO-Monkey_On_Mars/wiki/Interactions-scenes)
 
