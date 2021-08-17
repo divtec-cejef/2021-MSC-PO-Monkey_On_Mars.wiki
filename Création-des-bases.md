@@ -28,4 +28,4 @@ Ce script permet de gérer les mouvements du joueur (gauche droite, saut, gravit
 Des commentaires sont là pour expliquer le code, mais je vous conseille comme dit précédemment d'aller voir les tutos de [TUTO Unity FR](https://www.youtube.com/channel/UCJRwb5W4ZzG43J5_dViL6Fw).
 
 Ensuite, quand le script est fini, il faut le glisser en haut à gauche dans l'objet désiré (notre joueur) puis le script va s'afficher dans notre joueur (à droite).
-Finalement glissez votre Object (le joueur) dans le script.
+Finalement glissez votre GameObject (le joueur) dans le script.
