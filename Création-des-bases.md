@@ -20,7 +20,7 @@ Pour cela, vous devrez créer des scripts, en faisant clique droit sur votre dos
 
 ### Dans le script
 
-dans ce script, il les mouvements du joueur (gauche droite, saut, gravité) mais également permet de bloquer les saut à maximum 3 saut.
+Ce script permet de gérer les mouvements du joueur (gauche droite, saut, gravité) mais également de bloquer les sauts à un maximum de 3 sauts.
 
 ![script playerMouvement partie 1](https://github.com/divtec-cejef/2021-MSC-PO-Monkey_On_Mars/blob/main/Images/script%20PlayerMouvement%201.PNG)
 ![script playerMouvement partie 2](https://github.com/divtec-cejef/2021-MSC-PO-Monkey_On_Mars/blob/main/Images/script%20PlayerMouvement%202.PNG)
