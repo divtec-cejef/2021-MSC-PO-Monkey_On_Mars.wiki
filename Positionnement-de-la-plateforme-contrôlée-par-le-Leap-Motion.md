@@ -1,0 +1,2 @@
+Dès que le singe se pose sur la plateforme qui est contrôlée par le Leap Motion, la plateforme va se fixer sur l'écran de jeu et une nouvelle plateforme va être contrôlée par le Leap Motion. 
+![Code pour le positionnement de la plateforme](https://github.com/divtec-cejef/2021-MSC-PO-Monkey_On_Mars/blob/main/Images/PosePlateforme.png)
