@@ -16,7 +16,7 @@ Pour le dernier script en lien avec la pièce, nous avons fait un script pour la
 ![Script RandomCoin](https://github.com/divtec-cejef/2021-MSC-PO-Monkey_On_Mars/blob/main/Images/RandomCoin.png)
 
 # Malus
-## suppression des points au score
+## Suppression des points au score
 Nous avons commencé par réaliser un script pour que les malus nous fassent perdre 50 points lorsque le jeu détecte une collision entre le joueur et le montre ou le vaisseau.
 
 ![Script LoseVaisseau](https://github.com/divtec-cejef/2021-MSC-PO-Monkey_On_Mars/blob/main/Images/LoseVaisseau.png)
