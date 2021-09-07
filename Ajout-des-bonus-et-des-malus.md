@@ -27,10 +27,16 @@ Deuxième, nous avons réalisé un autre script pour que le malus touché par le
 ![Script RemoveVaisseau](https://github.com/divtec-cejef/2021-MSC-PO-Monkey_On_Mars/blob/main/Images/RemoveVaisseau.png)
 ***
 
-## Apparition aléatoire du malus
+## Apparition du vaisseau
+Le vaisseau spawn à la position posée et se déplace de gauche à droite.
+
+![Script SpawnVaisseau](https://github.com/divtec-cejef/2021-MSC-PO-Monkey_On_Mars/blob/main/Images/SpawnVaisseau.png)
+***
+
+## Apparition aléatoire du monstre
 Nous avons utilisé le même script que pour la pièce ait une position sur l'axe des X aléatoire comprise entre les valeurs visibles à l'écran.
 
-![Script RemoveCoin](https://github.com/divtec-cejef/2021-MSC-PO-Monkey_On_Mars/blob/main/Images/RemoveCoin.png)
+![Script RandomCoin](https://github.com/divtec-cejef/2021-MSC-PO-Monkey_On_Mars/blob/main/Images/RandomCoin.png)
 ***
 
 ## Déplacement gauche/droite du vaisseau
