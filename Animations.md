@@ -3,10 +3,9 @@
 ## Animation Course
 Pour créer une animation il faudra cliquer sur l'élément que l'on souhaite animé puis aller dans window --> animation --> animation
 Ensuite vous pourrez mettre vous image le temps que vous voulez et l'animation serra faite.
-https://github.com/divtec-cejef/2021-MSC-PO-Monkey_On_Mars/blob/main/Images/pageAnimation.PNG
+![pageAnimation](https://github.com/divtec-cejef/2021-MSC-PO-Monkey_On_Mars/blob/main/Images/pageAnimation.PNG)
 
-https://github.com/divtec-cejef/2021-MSC-PO-Monkey_On_Mars/blob/main/Images/pageAnimator.PNG
-
+![pageAnimator](https://github.com/divtec-cejef/2021-MSC-PO-Monkey_On_Mars/blob/main/Images/pageAnimator.PNG)
 
 ## Animation Jetpack
 ## Animation Coin
