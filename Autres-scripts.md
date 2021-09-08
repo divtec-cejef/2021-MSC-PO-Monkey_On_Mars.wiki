@@ -3,7 +3,7 @@ Permet de déplacer le vaisseau et de le retournez
 
 ![CodeVaisseau](https://github.com/divtec-cejef/2021-MSC-PO-Monkey_On_Mars/blob/main/Images/codeVaisseau.PNG)
 
-## script monkeyTeleporteSide
+## script monkeyTeleportSide
 Permet au singe de se téléporter de gauche à droite et inversement
 
 ![script monkeyTeleportSide](https://github.com/divtec-cejef/2021-MSC-PO-Monkey_On_Mars/blob/main/Images/script%20monkeyTeleporte.PNG)
