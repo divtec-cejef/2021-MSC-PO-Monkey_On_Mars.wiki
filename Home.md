@@ -19,4 +19,5 @@ Notre objectif est de faire un jeu de plateforme dans lequel un joueur doit cré
 * [Classement](https://github.com/divtec-cejef/2021-MSC-PO-Monkey_On_Mars/wiki/Classement)
 * [Gestion des bonus et des malus](https://github.com/divtec-cejef/2021-MSC-PO-Monkey_On_Mars/wiki/Gestion-des-bonus-et-des-malus)
 * [Positionnement de la plateforme contrôlée par le Leap Motion](https://github.com/divtec-cejef/2021-MSC-PO-Monkey_On_Mars/wiki/Positionnement-de-la-plateforme-contr%C3%B4l%C3%A9e-par-le-Leap-Motion)
+* [Autres scripts](https://github.com/divtec-cejef/2021-MSC-PO-Monkey_On_Mars/wiki/Autres-scripts)
 
