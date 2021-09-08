@@ -4,17 +4,17 @@ Permet de déplacer le vaisseau et de le retournez
 ![CodeVaisseau](https://github.com/divtec-cejef/2021-MSC-PO-Monkey_On_Mars/blob/main/Images/codeVaisseau.PNG)
 
 ## script monkeyTeleporteSide
-permet au singe de se téléporter de gauche à droite et inversement
+Permet au singe de se téléporter de gauche à droite et inversement
 
 ![script monkeyTeleporteSide](https://github.com/divtec-cejef/2021-MSC-PO-Monkey_On_Mars/blob/main/Images/script%20monkeyTeleporte.PNG)
 
 ## script getCoin
-permet d'ajouter des points au joueur quand il prend une pièce
+Permet d'ajouter des points au joueur quand il prend une pièce
 
 ![script getCoin](https://github.com/divtec-cejef/2021-MSC-PO-Monkey_On_Mars/blob/main/Images/script%20getCoin.PNG)
 
 ## script decorFollow
-permet que le décor suive le joueur avec un décalage
+Permet que le décor suive le joueur avec un décalage
 
 ![script decorFollow](https://github.com/divtec-cejef/2021-MSC-PO-Monkey_On_Mars/blob/main/Images/script%20decorFollow.PNG)
 
