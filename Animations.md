@@ -1,4 +1,4 @@
-# Animation Singe
+# Animation du jeu
 
 ## Animation Course
 ## Animation Jetpack
