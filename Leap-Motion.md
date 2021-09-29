@@ -14,7 +14,8 @@
 4. Placer la scène(Hands_Viewer_Demo) du Leap Motion dans la hiérarchie du projet.
 5. Ajout du code pour le déplacement d'une plateforme à l'aide de la position de la main.
 Nous avons réalisé le code suivant:
-`using System.Collections;
+`
+using System.Collections;
 using System;
 using System.Collections.Generic;
 using UnityEngine;
