@@ -15,7 +15,30 @@ Les scripts seront surement modifiés par la suite car on n'a pas encore introdu
 
 Ce script sert à changer de scène pour aller sur la scène de jeu.
 
-![Script SwitchToGameScene](https://github.com/divtec-cejef/2021-MSC-PO-Monkey_On_Mars/blob/main/Images/script%20SwitchToGameScene.PNG)
+```
+using System.Collections;
+using System.Collections.Generic;
+using UnityEngine;
+using UnityEngine.UI;
+using UnityEngine.SceneManagement;
+
+public class SwitchToGameScene : MonoBehaviour
+{
+    //initialisation des variables
+    public GameObject GroupName;
+    static public string groupeName;
+
+    public void playGame()
+    {
+
+        //r�cup�re la valeur du champ text GroupeName
+        groupeName = GroupName.GetComponent<Text>().text;
+
+        //charge la scene de jeu (quand on appuiera sur le bouton)
+        SceneManager.LoadScene("Game");
+    }
+}
+```
 
 Ensuite le script fini, mettre le script dans Canvas puis Canvas dans le bouton (à droite dans l'onglet button, on clic) puis sélectionner SwitchToMainMenu, playGame(). Et faire de même pour les autres scripts si besoin.
 
