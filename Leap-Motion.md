@@ -16,8 +16,6 @@
 Nous avons réalisé le code suivant:
 
 `
-
-
 using System.Collections;
 using System;
 using System.Collections.Generic;
@@ -86,9 +84,6 @@ public class MovePlateforme : MonoBehaviour
         
     }
 }    
-
-
-
 `
 
 
