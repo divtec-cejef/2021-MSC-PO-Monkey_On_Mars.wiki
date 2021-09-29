@@ -14,7 +14,6 @@
 4. Placer la scène(Hands_Viewer_Demo) du Leap Motion dans la hiérarchie du projet.
 5. Ajout du code pour le déplacement d'une plateforme à l'aide de la position de la main.
 Nous avons réalisé le code suivant:
-![Code MovePlateforme](https://github.com/divtec-cejef/2021-MSC-PO-Monkey_On_Mars/blob/main/Images/code-movePlateformeV2.png)
 `using System.Collections;
 using System;
 using System.Collections.Generic;
