@@ -15,7 +15,7 @@
 5. Ajout du code pour le déplacement d'une plateforme à l'aide de la position de la main.
 Nous avons réalisé le code suivant:
 
-{
+`
 using System.Collections;
 using System;
 using System.Collections.Generic;
@@ -79,13 +79,12 @@ public class MovePlateforme : MonoBehaviour
             }
         }
 
-        //Nous faisons des calculs pour positionner la plateforme correctement devant l'�cran
+        //Nous faisons des calculs pour positionner la plateforme correctement devant l'écran
         //transformMe.position = new Vector3(transformPalm.position.x * (-100), transformPalm.position.y * 40 + 65, transformMe.position.z);
         
     }
-}  
-  
-}
+}    
+`
 
 Ce code récupère les valeurs "X" de la position de la main détectée par le Leap Motion et déplace la plateforme en fonction des coordonnée de la main.
 
