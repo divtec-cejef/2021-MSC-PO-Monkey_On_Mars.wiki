@@ -2,7 +2,23 @@
 
 Permet d'avoir la caméra qui suit le joueur sur l'axe Y
 
-![CameraFollow](https://github.com/divtec-cejef/2021-MSC-PO-Monkey_On_Mars/blob/main/Images/script%20CameraFollow.PNG)
+```
+using UnityEngine;
+
+public class CameraFollow : MonoBehaviour
+{
+    public GameObject monkey;
+    public Vector3 postOffset;
+
+    private Vector3 velocity;
+
+    void Update()
+    {
+        transform.position = new Vector3(transform.position.x, (monkey.transform.position.y + 1), transform.position.z);
+    }
+}
+
+```
 
 (mettre le script sur la caméra par la suite)
 
