@@ -86,6 +86,7 @@ public class MovePlateforme : MonoBehaviour
 }    
 `
 
+
 Ce code récupère les valeurs "X" de la position de la main détectée par le Leap Motion et déplace la plateforme en fonction des coordonnée de la main.
 
 Le script est ajouté à l'objet "plateforme" et l'on passe en paramètre la position de la main (le Component "Transform" du R_plam)  et la position de la plateforme (le Component "Transform" de la plateforme).
