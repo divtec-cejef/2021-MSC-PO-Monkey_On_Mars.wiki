@@ -1,6 +1,6 @@
 Dès que le singe se pose sur la plateforme qui est contrôlée par le Leap Motion, la plateforme va se fixer sur l'écran de jeu et une nouvelle plateforme va être contrôlée par le Leap Motion. (ce script sera sur le script "PlayerMouvement")
 ```
-//mets posMax au minimum au d�but de la partie
+//mets posMax au minimum au début de la partie
         if (isGrounded == true)
         {
             posMax = -5;
@@ -12,7 +12,7 @@ Dès que le singe se pose sur la plateforme qui est contrôlée par le Leap Moti
             animator.SetBool("IsInAir", true);
             posMax = posY.transform.position.y;
         }
-        //sinon l'animation s'arr�te
+        //sinon l'animation s’arrête
         else
         {
             animator.SetBool("IsInAir", false);
@@ -45,7 +45,7 @@ Dès que le singe se pose sur la plateforme qui est contrôlée par le Leap Moti
         if (isGrounded == true)
         {
             
-            //si le bouton de saut est press�
+            //si le bouton de saut est pressé
             if (isJumping == true)
             {
                 //fait un saut
