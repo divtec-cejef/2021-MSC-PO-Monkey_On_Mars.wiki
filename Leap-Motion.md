@@ -83,6 +83,7 @@ public class MovePlateforme : MonoBehaviour
         
     }
 }  
+  
 `
 
 Ce code récupère les valeurs "X" de la position de la main détectée par le Leap Motion et déplace la plateforme en fonction des coordonnée de la main.
