@@ -14,7 +14,7 @@
 4. Double clic sur (Hands_Viewer_Demo) du Leap Motion dans la hiérarchie du projet. ![scène](https://github.com/divtec-cejef/2021-MSC-PO-Monkey_On_Mars/blob/main/Images/sc%C3%A8ne.png)
 5. Créer un dossier "import" dans Asset
 6. Importer l'image en PNG que vous souhaitez déplacer avec la main et après la glisser sur la scène pour qu'elle s'affiche
-7. Ajout du code pour le déplacement d'une plateforme à l'aide de la position de la main.(Nommer le fichier "MovePlateforme") ![Création script](https://github.com/divtec-cejef/2021-MSC-PO-Monkey_On_Mars/blob/main/Images/cr%C3%A9ation%20script.png)
+7. Ajout du code pour le déplacement d'une plateforme à l'aide de la position de la main.(Nommer le fichier "MoveObject") ![Création script](https://github.com/divtec-cejef/2021-MSC-PO-Monkey_On_Mars/blob/main/Images/cr%C3%A9ation%20script.png)
 Nous avons réalisé le code suivant:
 
 ```
@@ -24,7 +24,7 @@ using System.Collections.Generic;
 using UnityEngine;
 using Leap;
 
-public class MovePlateforme : MonoBehaviour
+public class MoveObject : MonoBehaviour
 {
 
 
