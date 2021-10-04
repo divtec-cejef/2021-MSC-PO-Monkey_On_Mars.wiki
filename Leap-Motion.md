@@ -61,6 +61,7 @@ Vous verrez à gauche un élément devenir blanc déplier le et vous trouverez l
 
 Puis arrêter le avec le même bouton que pour lancer.
 
-Le script est a ajouter à l'objet que vous avez ajouté et l'on passe en paramètre la position de la main (le Component "Transform" du R_palm)  et la position de l'objet que vous avez placé (le Component "Transform" de l'objet), un drag and drop suffit.![paramètre position](https://github.com/divtec-cejef/2021-MSC-PO-Monkey_On_Mars/blob/main/Images/script.png)
+Le script est a ajouter à l'objet que vous avez ajouté et l'on passe en paramètre la position de la main (le Component "Transform" du R_palm)  et la position de l'objet que vous avez placé (le Component "Transform" de l'objet), un drag and drop suffit.
+![paramètre position](https://github.com/divtec-cejef/2021-MSC-PO-Monkey_On_Mars/blob/main/Images/script.png)
 
 Si tout est OK, quand vous pressez sur "Scene" au lieu de "Game" au haut un peu à gauche
