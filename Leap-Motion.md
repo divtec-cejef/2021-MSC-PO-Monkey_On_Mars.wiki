@@ -8,7 +8,7 @@
 **Le Leap Motion est maintenant connecté et détectable depuis Unity**
 
 ## Ajouter le Leap Motion dans un projet Unity
-1. Télécharger les assets Unity pour le Leap Motion [Leap Motion Assets Unity](https://github.com/divtec-cejef/2021-MSC-PO-Monkey_On_Mars/tree/main/Leap.Motion.Unity.Modules.4.7.1/Leap.Motion.Unity.Modules.4.7.1) (il faudra vous créer un compte)
+1. Télécharger les assets Unity pour le Leap Motion [Leap Motion Assets Unity](https://github.com/divtec-cejef/2021-MSC-PO-Monkey_On_Mars/tree/main/Leap.Motion.Unity.Modules.4.7.1/Leap.Motion.Unity.Modules.4.7.1)
 2. Décompresser le dossier téléchargé.
 3. Importer les assets sur Unity.
 4. Placer la scène(Hands_Viewer_Demo) du Leap Motion dans la hiérarchie du projet.
