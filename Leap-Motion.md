@@ -43,7 +43,7 @@ public class MoveObject : MonoBehaviour
     {
         
         //pour que la plateforme suive le singe avec un espace de 5
-        //transformMe.position = new Vector3(transformPalm.position.x * (-100), transformMe.position.y, transformMe.position.z);
+        transformMe.position = new Vector3(transformPalm.position.x * (-100), transformMe.position.y, transformMe.position.z);
 
 
         
