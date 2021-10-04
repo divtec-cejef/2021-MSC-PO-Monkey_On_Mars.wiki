@@ -11,7 +11,7 @@
 1. Télécharger les assets Unity pour le Leap Motion [Leap Motion Assets Unity](https://github.com/divtec-cejef/2021-MSC-PO-Monkey_On_Mars/tree/main/Leap.Motion.Unity.Modules.4.7.1/Leap.Motion.Unity.Modules.4.7.1) (cliquer un à un sur les fichiers et presser "download" un peu à droite
 2. Décompresser le dossier téléchargé.
 3. Importer les assets sur Unity. ![import Asset](https://github.com/divtec-cejef/2021-MSC-PO-Monkey_On_Mars/blob/main/Images/import%20asset.png)
-4. Placer la scène(Hands_Viewer_Demo) du Leap Motion dans la hiérarchie du projet. ![scène](https://github.com/divtec-cejef/2021-MSC-PO-Monkey_On_Mars/blob/main/Images/sc%C3%A8ne.png)
+4. Double clic sur (Hands_Viewer_Demo) du Leap Motion dans la hiérarchie du projet. ![scène](https://github.com/divtec-cejef/2021-MSC-PO-Monkey_On_Mars/blob/main/Images/sc%C3%A8ne.png)
 5. Créer un dossier "import" dans Asset
 6. Importer l'image en PNG que vous souhaitez déplacer avec la main et après la glisser sur la scène pour qu'elle s'affiche
 7. Ajout du code pour le déplacement d'une plateforme à l'aide de la position de la main.(Nommer le fichier "MovePlateforme") ![Création script](https://github.com/divtec-cejef/2021-MSC-PO-Monkey_On_Mars/blob/main/Images/cr%C3%A9ation%20script.png)
