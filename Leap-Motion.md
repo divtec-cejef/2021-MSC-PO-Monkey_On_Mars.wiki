@@ -54,4 +54,4 @@ public class MoveObject : MonoBehaviour
 
 Ce code récupère les valeurs "X" de la position de la main détectée par le Leap Motion et déplace la plateforme en fonction des coordonnée de la main.
 
-Le script est ajouté à l'objet "plateforme" et l'on passe en paramètre la position de la main (le Component "Transform" du R_palm)  et la position de la plateforme (le Component "Transform" de la plateforme), un drag and drop suffit.![paramètre position](https://github.com/divtec-cejef/2021-MSC-PO-Monkey_On_Mars/blob/main/Images/script.png)
+Le script est a ajouter à l'objet que vous avez ajouté et l'on passe en paramètre la position de la main (le Component "Transform" du R_palm)  et la position de la plateforme (le Component "Transform" de la plateforme), un drag and drop suffit.![paramètre position](https://github.com/divtec-cejef/2021-MSC-PO-Monkey_On_Mars/blob/main/Images/script.png)
