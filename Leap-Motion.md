@@ -12,7 +12,9 @@
 2. Décompresser le dossier téléchargé.
 3. Importer les assets sur Unity.
 4. Placer la scène(Hands_Viewer_Demo) du Leap Motion dans la hiérarchie du projet.
-5. Ajout du code pour le déplacement d'une plateforme à l'aide de la position de la main.
+5. Créer un dossier "import" dans Asset
+6. Importer l'image en PNG que vous souhaitez déplacer avec la main et après la glisser sur la scène pour qu'elle s'affiche
+7. Ajout du code pour le déplacement d'une plateforme à l'aide de la position de la main.
 Nous avons réalisé le code suivant:
 
 ```
