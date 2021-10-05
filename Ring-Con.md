@@ -21,7 +21,7 @@ Choisir la touche que nous suouhaitons utiliser pour en suite lui affecter la to
 
 ![Interface logiciel reWASD](https://github.com/divtec-cejef/2021-MSC-PO-Monkey_On_Mars/blob/main/Images/reWASD.png)
 
-## Comment déplacer le personnages avec le Ring-Con
+## Comment déplacer le personnage avec le Ring-Con
 Pour faire bouger le personnage à l'aide du Ring-Con c'est très facile. Il suffit simplement de configurer les touches clavier que nous avons choisi de mettre aux macros définies dans l'application reWASD.
 Nous avons choisi de mettre la touche "a" pour aller à gauche, la touche "d" pour aller à droite et la touche "space" pour sauter.
 
