@@ -6,8 +6,8 @@ using UnityEngine;
 public class PlayerMovement : MonoBehaviour
 {
     public float moveSpeedPlayer;
-    public float jumpForce;
-    public bool isJumping;
+    public float jumpForce = 1000;
+    public bool isJumping = 1000;
     public Rigidbody2D rb;
     private Vector3 velocity = Vector3.zero;
     private float horizontalMovement;
