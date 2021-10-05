@@ -17,6 +17,7 @@ Il ne faut changer aucun paramètre, il faut juste cliquer sur "start".
 
 ### reWASD
 reWASD nous permettra de créer des macros sur l’émulation de la manette XBOX360 en touche clavier.
+Choisir la touche que nous suouhaitons utiliser pour en suite lui affecter la touche clavier que l'on veut.
 
 ![Interface logiciel reWASD](https://github.com/divtec-cejef/2021-MSC-PO-Monkey_On_Mars/blob/main/Images/reWASD.png)
 
