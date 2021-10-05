@@ -11,7 +11,7 @@ Monkey On Mars est un jeu dans lequel un joueur devra créer un parcours (style 
 Notre objectif est de faire un jeu de plateforme dans lequel un joueur doit créer le parcours en plaçant des plateformes avec ses mains à l'aide du Leap Motion et le deuxième joueur lui doit faire le parcours que le premier a réalisé en se déplaçant avec le Ring-Con. Pendant le parcours, il y aura quelques malus qui apparaitront pour ralentir le joueur qui doit effectuer le parcours (vaisseau, météorite, ovni).
 ## Tuto
 * [Début du tuto](https://github.com/divtec-cejef/2021-MSC-PO-Monkey_On_Mars/wiki/Unity)
-* [suite du tuto](https://github.com/divtec-cejef/2021-MSC-PO-Monkey_On_Mars/wiki/Leamp-Motion)
+* [Suite du tuto](https://github.com/divtec-cejef/2021-MSC-PO-Monkey_On_Mars/wiki/Leap-Motion)
 ## Pré-requis
 * [Unity & Visual Studio Code](https://github.com/divtec-cejef/2021-MSC-PO-Monkey_On_Mars/wiki/Unity)
 * [Leap Motion](https://github.com/divtec-cejef/2021-MSC-PO-Monkey_On_Mars/wiki/Leap-Motion)
