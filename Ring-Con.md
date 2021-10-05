@@ -52,7 +52,7 @@ public class PlayerMovement : MonoBehaviour
 1. Appuyer sur le bouton qui se trouve sur le côté du Joy-Con.
 2. Aller dans les paramètres Bluetooth et ajouter le Joy-Con.
 3. Installer [Ring-Con Driver](https://github.com/divtec-cejef/2021-MSC-PO-Monkey_On_Mars/tree/RingCon-Driver) (télécharger la branche en appuyant sur le bouton vert "Code" à droite)
-4. Installer [reWASD](https://www.rewasd.com/blog/post/rewasd-xbox-360-controller-emulator-macro-controller#:~:text=To%20create%20a%20macro%20controller,forget%20to%20unmap%20the%20button.)
+4. Installer [reWASD](https://www.rewasd.com/blog/post/rewasd-xbox-360-controller-emulator-macro-controller#:~:text=To%20create%20a%20macro%20controller,forget%20to%20unmap%20the%20button.) (Peut-être pas possible si connecter au hotspot, se mettre en partage de connexion par câble)
 
 ### Ring-Con Driver
 Ring-Con Driver nous permettra une fois le Joy-Con assemblé au Ring-Con de simuler une manette de XBOX360.
@@ -68,7 +68,7 @@ Il ne faut changer aucun paramètre, il faut juste cliquer sur "start".
 reWASD nous permettra de créer des macros sur l’émulation de la manette XBOX360 en touche clavier.
 Choisir la touche que nous souhaitons utiliser pour en suite lui affecter la touche clavier que l'on veut.
 
-![Interface logiciel reWASD](https://github.com/divtec-cejef/2021-MSC-PO-Monkey_On_Mars/blob/main/Images/reWASD.png) (Peut-être pas possible si connecter au hotspot, se mettre en partage de connexion par câble)
+![Interface logiciel reWASD](https://github.com/divtec-cejef/2021-MSC-PO-Monkey_On_Mars/blob/main/Images/reWASD.png)
 
 ## Comment déplacer le personnage avec le Ring-Con
 Pour faire bouger le personnage à l'aide du Ring-Con c'est très facile. Il suffit simplement de configurer les touches clavier que nous avons choisi de mettre aux macros définies dans l'application reWASD.
