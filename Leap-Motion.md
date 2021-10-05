@@ -14,7 +14,7 @@
 4. Double clic sur (Hands_Viewer_Demo) du Leap Motion dans la hiérarchie du projet. ![scène](https://github.com/divtec-cejef/2021-MSC-PO-Monkey_On_Mars/blob/main/Images/sc%C3%A8ne.png)
 5. Créer un dossier "import" dans Asset
 6. Importer l'image en PNG que vous souhaitez déplacer avec la main et après la glisser sur la scène pour qu'elle s'affiche
-7. Ajout du code pour le déplacement d'une plateforme à l'aide de la position de la main. (Nommer le fichier "MoveObject") ![Création script](https://github.com/divtec-cejef/2021-MSC-PO-Monkey_On_Mars/blob/main/Images/cr%C3%A9ation%20script.png)
+7. Ajout du code pour le déplacement d'un objet à l'aide de la position de la main. (Nommer le fichier "MoveObject") ![Création script](https://github.com/divtec-cejef/2021-MSC-PO-Monkey_On_Mars/blob/main/Images/cr%C3%A9ation%20script.png)
 Nous avons réalisé le code suivant:
 
 ```
@@ -42,7 +42,7 @@ public class MoveObject : MonoBehaviour
     void Update()
     {
         
-        //pour que la plateforme suive le singe avec un espace de 5
+        //pour que la plateforme suive la main * 100 pour augmenter la distance de déplacement gauche droite
         transformMe.position = new Vector3(transformPalm.position.x * (-100), transformMe.position.y, transformMe.position.z);
 
 
@@ -52,11 +52,12 @@ public class MoveObject : MonoBehaviour
 ```
 
 
-Ce code récupère les valeurs "X" de la position de la main détectée par le Leap Motion et déplace la plateforme en fonction des coordonnée de la main.
+Ce code récupère les valeurs "X" de la position de la main détectée par le Leap Motion et déplace l'objete en fonction des coordonnée de la main.
 
 Lancer le jeu avec le bouton triangulaire au milieu en de l'écran.
 
-Vous verrez à gauche un élément devenir blanc déplier le et vous trouverez le "R_Palm".
+Placer votre main gauche au dessus du Leap Motion à une vingtaine de centimètres.
+Vous verrez à gauche un élément devenir blanc déplier le et vous trouverez le "R_Palm" ou "L_Palm".
 ![main](https://github.com/divtec-cejef/2021-MSC-PO-Monkey_On_Mars/blob/main/Images/mainAffichage.png)
 
 Puis arrêter le avec le même bouton que pour lancer.
