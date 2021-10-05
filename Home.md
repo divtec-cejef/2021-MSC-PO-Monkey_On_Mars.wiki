@@ -13,7 +13,7 @@ Notre objectif est de faire un jeu de plateforme dans lequel un joueur doit cré
 * [Début du tuto](https://github.com/divtec-cejef/2021-MSC-PO-Monkey_On_Mars/wiki/Unity)
 * [Suite du tuto](https://github.com/divtec-cejef/2021-MSC-PO-Monkey_On_Mars/wiki/Leap-Motion)
 ## Pré-requis
-* [Unity & Visual Studio Code](https://github.com/divtec-cejef/2021-MSC-PO-Monkey_On_Mars/wiki/Unity)
+* [Unity & Visual Studio 19](https://github.com/divtec-cejef/2021-MSC-PO-Monkey_On_Mars/wiki/Unity)
 * [Leap Motion](https://github.com/divtec-cejef/2021-MSC-PO-Monkey_On_Mars/wiki/Leap-Motion)
 * [Ring Con](https://github.com/divtec-cejef/2021-MSC-PO-Monkey_On_Mars/wiki/Ring-Con)
 * [Création des bases](https://github.com/divtec-cejef/2021-MSC-PO-Monkey_On_Mars/wiki/Cr%C3%A9ation-des-bases)
