@@ -76,3 +76,5 @@ public class PlayerMovement : MonoBehaviour
     }
 }
 ```
+
+* Placer une plateforme et juste en dessous du singe
