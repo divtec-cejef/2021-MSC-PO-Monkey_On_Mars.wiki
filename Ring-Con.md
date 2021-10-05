@@ -44,7 +44,7 @@ public class PlayerMovement : MonoBehaviour
 * Placer une plateforme et juste en dessous du singe
 * Sélectionner la caméra et la reculer sur sa position Z
 * Ajouter au singe un Rigidbody 2D et un Box Collider 2D et ajouter aussi le script que vous venez de créer au singe
-> Se sont des components
+° Ce sont des components
 * Dans les paramètres du script drag and drop le RigidBody2D du singe dans la variable "rb"
 * Ajouter à la plateforme un Box Collider 2D
 
