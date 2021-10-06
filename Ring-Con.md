@@ -1,5 +1,6 @@
 # Ring-Con
 ## Créer un script pour le déplacement du singe:
+* Nom du script "PlayerMovement"
 ```
 using UnityEngine;
 
