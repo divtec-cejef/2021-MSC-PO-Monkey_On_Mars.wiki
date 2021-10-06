@@ -86,3 +86,5 @@ Comment définir ses touches personnalisées dans l'application Unity.
 (Nous avons changé uniquement les valeurs "Postive Button")
 ![Paramètres pour le saut](https://github.com/divtec-cejef/2021-MSC-PO-Monkey_On_Mars/blob/main/Images/FEN_Project-Settings-jump.png) 
 
+6. Si il ne bouge pas il faudra mettre la valeur 1000 dans les paramètres de "jumpforce" et "de déplacement" à droite de l'écran dans le component du script
+
