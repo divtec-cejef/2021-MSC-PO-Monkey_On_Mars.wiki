@@ -71,5 +71,5 @@ Si tout est OK, quand vous pressez sur "Scene" au lieu de "Game" au haut un peu 
 
 # Problème
 
-* Dans le script qui cause probleme, supprimer la condition du "if" (pas tout le "if" juste la condition qui pose problème) qui est obsolète (elle y est 3fois normalement).
+* Dans le script qui cause problème, supprimer la condition du "if" (pas tout le "if" juste la condition qui pose problème) qui est obsolète (elle y est 3fois normalement).
 * Double clic sur le message d'erreur dans la console pour accéder au script et à la ligne qui pose problème
