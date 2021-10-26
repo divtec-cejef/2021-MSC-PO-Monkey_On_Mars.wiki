@@ -68,3 +68,7 @@ Le script est a ajouter à l'objet que vous avez ajouté et l'on passe en param�
 ![paramètre position](https://github.com/divtec-cejef/2021-MSC-PO-Monkey_On_Mars/blob/main/Images/script.png)
 
 Si tout est OK, quand vous pressez sur "Scene" au lieu de "Game" au haut un peu à gauche
+
+# Problème
+
+* Dans le script qui cause probleme, supprimer la condition qui est obsolète (elle y est 3fois normalement).
